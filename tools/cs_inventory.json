@@ -1,0 +1,1692 @@
+{
+ "iUI.Core/Accessibility/Accessibility.cs": [
+  [
+   "SelectorAutomationPeer",
+   "SelectionItemAutomationPeer",
+   "ExpandCollapseAutomationPeer",
+   "ProgressBarAutomationPeer"
+  ],
+  4123,
+  {
+   "ExpandCollapseAutomationPeer": 1152,
+   "ProgressBarAutomationPeer": 788,
+   "SelectionItemAutomationPeer": 1114,
+   "SelectorAutomationPeer": 961
+  }
+ ],
+ "iUI.Core/Accessibility/AdvancedAutomation.cs": [
+  [
+   "TextAutomationPeer",
+   "VirtualizedItemAutomationPeer"
+  ],
+  1561,
+  {
+   "TextAutomationPeer": 923,
+   "VirtualizedItemAutomationPeer": 530
+  }
+ ],
+ "iUI.Core/Accessibility/AdvancedControlsPeers.cs": [
+  [
+   "ButtonAutomationPeer",
+   "ToggleAutomationPeer",
+   "TextBoxAutomationPeer",
+   "RangeAutomationPeer",
+   "ComboBoxAutomationPeer",
+   "ToggleSwitchAutomationPeer",
+   "RatingAutomationPeer"
+  ],
+  4731,
+  {
+   "ButtonAutomationPeer": 610,
+   "ComboBoxAutomationPeer": 439,
+   "RangeAutomationPeer": 765,
+   "RatingAutomationPeer": 751,
+   "TextBoxAutomationPeer": 718,
+   "ToggleAutomationPeer": 655,
+   "ToggleSwitchAutomationPeer": 703
+  }
+ ],
+ "iUI.Core/Accessibility/AutomationFactory.cs": [
+  [
+   "AutomationPeerFactory",
+   "GenericAutomationPeer"
+  ],
+  1476,
+  {
+   "AutomationPeerFactory": 1091,
+   "GenericAutomationPeer": 235
+  }
+ ],
+ "iUI.Core/Accessibility/Base.cs": [
+  [
+   "AutomationControlType",
+   "AutomationPattern",
+   "AutomationProperty",
+   "ExpandCollapseState",
+   "AutomationEventId",
+   "AutomationPeer",
+   "AutomationProperties",
+   "AutomationPeerExtensions"
+  ],
+  3153,
+  {
+   "AutomationControlType": 125,
+   "AutomationEventId": 203,
+   "AutomationPattern": 122,
+   "AutomationPeer": 1085,
+   "AutomationPeerExtensions": 138,
+   "AutomationProperties": 1136,
+   "AutomationProperty": 146,
+   "ExpandCollapseState": 52
+  }
+ ],
+ "iUI.Core/Animation/AdvancedComposition.cs": [
+  [
+   "CompositionProperty",
+   "CompositionExpression",
+   "CompositionVisual",
+   "CompositionTarget"
+  ],
+  3208,
+  {
+   "CompositionExpression": 143,
+   "CompositionProperty": 98,
+   "CompositionTarget": 906,
+   "CompositionVisual": 1954
+  }
+ ],
+ "iUI.Core/Animation/Animation.cs": [
+  [
+   "EasingFunction",
+   "Easings",
+   "Timeline",
+   "AnimationClock",
+   "AnimationScheduler",
+   "Animation",
+   "FloatAnimation",
+   "PointAnimation",
+   "MatrixAnimation",
+   "AnimationExtensions"
+  ],
+  5206,
+  {
+   "Animation": 492,
+   "AnimationClock": 847,
+   "AnimationExtensions": 816,
+   "AnimationScheduler": 551,
+   "EasingFunction": 55,
+   "Easings": 682,
+   "FloatAnimation": 127,
+   "MatrixAnimation": 284,
+   "PointAnimation": 154,
+   "Timeline": 1065
+  }
+ ],
+ "iUI.Core/Animation/Composition.cs": [
+  [
+   "CompositionEffect",
+   "DropShadow",
+   "CompositionEffectBrush",
+   "CompositionAnimationGroup",
+   "Composition"
+  ],
+  1021,
+  {
+   "Composition": 216,
+   "CompositionAnimationGroup": 336,
+   "CompositionEffect": 66,
+   "CompositionEffectBrush": 162,
+   "DropShadow": 135
+  }
+ ],
+ "iUI.Core/Animation/CompositionScheduler.cs": [
+  [
+   "CompositionScheduler",
+   "CompositionFrameEventArgs",
+   "CompositionTransform"
+  ],
+  3176,
+  {
+   "CompositionFrameEventArgs": 382,
+   "CompositionScheduler": 2028,
+   "CompositionTransform": 431
+  }
+ ],
+ "iUI.Core/Application/Application.cs": [
+  [
+   "UIApplication"
+  ],
+  1026,
+  {
+   "UIApplication": 796
+  }
+ ],
+ "iUI.Core/Application/Dispatcher.cs": [
+  [
+   "Dispatcher"
+  ],
+  1149,
+  {
+   "Dispatcher": 703
+  }
+ ],
+ "iUI.Core/Binding/Binding.cs": [
+  [
+   "BindingMode",
+   "IValueConverter",
+   "Binding",
+   "BindingExpression",
+   "BindingOperations"
+  ],
+  5330,
+  {
+   "Binding": 366,
+   "BindingExpression": 4118,
+   "BindingMode": 62,
+   "BindingOperations": 421,
+   "IValueConverter": 219
+  }
+ ],
+ "iUI.Core/Commands/CommandSystem.cs": [
+  [
+   "CommandContext",
+   "UICommand",
+   "CommandInvokedEventArgs",
+   "CommandRegistry",
+   "KeyChord",
+   "ShortcutTable",
+   "ITextInputTarget",
+   "IKeyCaptureTarget",
+   "ShortcutDispatcher",
+   "ToolbarDefinition",
+   "Workspace",
+   "WorkspaceManager"
+  ],
+  19649,
+  {
+   "CommandContext": 89,
+   "CommandInvokedEventArgs": 262,
+   "CommandRegistry": 1735,
+   "IKeyCaptureTarget": 44,
+   "ITextInputTarget": 40,
+   "KeyChord": 1004,
+   "ShortcutDispatcher": 4256,
+   "ShortcutTable": 1869,
+   "ToolbarDefinition": 231,
+   "UICommand": 1278,
+   "Workspace": 1102,
+   "WorkspaceManager": 3243
+  }
+ ],
+ "iUI.Core/Controls/AdvancedControls.cs": [
+  [
+   "Menu",
+   "MenuItem",
+   "HeaderedContentControl",
+   "DialogResult",
+   "Dialog",
+   "ToolTip",
+   "TabControl",
+   "TabItem",
+   "TreeView",
+   "ToolBar",
+   "ToolBarSeparator",
+   "ToolTipService",
+   "ContentDialog",
+   "SearchBox",
+   "AutoSuggestBox",
+   "Calendar",
+   "DatePicker",
+   "TimePicker",
+   "SplitButton",
+   "InfoBar",
+   "InfoBarSeverity",
+   "NavigationView",
+   "BreadcrumbBar",
+   "ColorPicker",
+   "RichEditBox",
+   "ToggleSwitch",
+   "RatingControl",
+   "PipsPager",
+   "TeachingTip",
+   "CommandBar",
+   "MenuBar",
+   "CalendarDatePicker"
+  ],
+  9858,
+  {
+   "AutoSuggestBox": 459,
+   "BreadcrumbBar": 209,
+   "Calendar": 442,
+   "CalendarDatePicker": 108,
+   "ColorPicker": 252,
+   "CommandBar": 199,
+   "ContentDialog": 574,
+   "DatePicker": 521,
+   "Dialog": 356,
+   "DialogResult": 45,
+   "HeaderedContentControl": 87,
+   "InfoBar": 361,
+   "InfoBarSeverity": 65,
+   "Menu": 488,
+   "MenuBar": 203,
+   "MenuItem": 640,
+   "NavigationView": 341,
+   "PipsPager": 503,
+   "RatingControl": 519,
+   "RichEditBox": 564,
+   "SearchBox": 253,
+   "SplitButton": 260,
+   "TabControl": 167,
+   "TabItem": 94,
+   "TeachingTip": 158,
+   "TimePicker": 457,
+   "ToggleSwitch": 162,
+   "ToolBar": 424,
+   "ToolBarSeparator": 49,
+   "ToolTip": 130,
+   "ToolTipService": 333,
+   "TreeView": 295
+  }
+ ],
+ "iUI.Core/Controls/ComboDropDown.cs": [
+  [
+   "ComboDropDownList"
+  ],
+  12879,
+  {
+   "ComboDropDownList": 11466
+  }
+ ],
+ "iUI.Core/Controls/CommandMenus.cs": [
+  [
+   "MenuEntry",
+   "MenuDefinition",
+   "CommandMenuBar",
+   "CommandMenuPanel"
+  ],
+  15480,
+  {
+   "CommandMenuBar": 5494,
+   "CommandMenuPanel": 6749,
+   "MenuDefinition": 237,
+   "MenuEntry": 1260
+  }
+ ],
+ "iUI.Core/Controls/Controls.cs": [
+  [
+   "Control",
+   "ContentControl",
+   "Border",
+   "Button",
+   "ToggleButton",
+   "CheckBox",
+   "RadioButton",
+   "Selector",
+   "ComboBox",
+   "SelectorItemCollection",
+   "Expander",
+   "RangeBase",
+   "ProgressBar",
+   "Slider",
+   "TextBox",
+   "NumberBox",
+   "PasswordBox",
+   "Label",
+   "ImageVisual",
+   "StretchMode",
+   "Separator",
+   "ItemsControl",
+   "ItemsRepeater",
+   "ScrollViewer",
+   "ICommand",
+   "RelayCommand"
+  ],
+  36818,
+  {
+   "Border": 1078,
+   "Button": 1084,
+   "CheckBox": 795,
+   "ComboBox": 4276,
+   "ContentControl": 254,
+   "Control": 3147,
+   "Expander": 454,
+   "ICommand": 132,
+   "ImageVisual": 540,
+   "ItemsControl": 492,
+   "ItemsRepeater": 3778,
+   "Label": 74,
+   "NumberBox": 1177,
+   "PasswordBox": 131,
+   "ProgressBar": 44,
+   "RadioButton": 414,
+   "RangeBase": 570,
+   "RelayCommand": 450,
+   "ScrollViewer": 2366,
+   "Selector": 1173,
+   "SelectorItemCollection": 619,
+   "Separator": 97,
+   "Slider": 1112,
+   "StretchMode": 57,
+   "TextBox": 8424,
+   "ToggleButton": 594
+  }
+ ],
+ "iUI.Core/Controls/ListBox.cs": [
+  [
+   "ListBox"
+  ],
+  14182,
+  {
+   "ListBox": 11567
+  }
+ ],
+ "iUI.Core/Controls/OptionsDialogs.cs": [
+  [
+   "OptionsPage",
+   "OptionsModel",
+   "OptionsDialog",
+   "PendingShortcutChange",
+   "ShortcutEditorModel",
+   "KeyCaptureBox",
+   "ShortcutEditorView",
+   "WorkspacePageView"
+  ],
+  20656,
+  {
+   "KeyCaptureBox": 1865,
+   "OptionsDialog": 3467,
+   "OptionsModel": 1932,
+   "OptionsPage": 552,
+   "PendingShortcutChange": 98,
+   "ShortcutEditorModel": 4387,
+   "ShortcutEditorView": 3480,
+   "WorkspacePageView": 2132
+  }
+ ],
+ "iUI.Core/Controls/OverlayInfrastructure.cs": [
+  [
+   "OverlayDismissMode",
+   "OverlayLayer",
+   "OverlayManager",
+   "Popup",
+   "Flyout",
+   "WindowLike"
+  ],
+  5248,
+  {
+   "Flyout": 40,
+   "OverlayDismissMode": 85,
+   "OverlayLayer": 1594,
+   "OverlayManager": 555,
+   "Popup": 1565,
+   "WindowLike": 664
+  }
+ ],
+ "iUI.Core/Controls/Panels.cs": [
+  [
+   "StackPanel",
+   "Grid",
+   "Canvas",
+   "DockPanel",
+   "WrapPanel",
+   "GridLength",
+   "ClipboardBuffer"
+  ],
+  751,
+  {
+   "Canvas": 43,
+   "ClipboardBuffer": 173,
+   "DockPanel": 49,
+   "Grid": 39,
+   "GridLength": 264,
+   "StackPanel": 51,
+   "WrapPanel": 49
+  }
+ ],
+ "iUI.Core/Controls/ProControls.cs": [
+  [
+   "UITimer",
+   "ProTheme",
+   "ToolDefinition",
+   "ToolGroup",
+   "ToolChangedEventArgs",
+   "Toolbox",
+   "ToolFlyoutPanel",
+   "TreeNode",
+   "TreeRow",
+   "TreeNodeEventArgs",
+   "ObjectTree",
+   "Part",
+   "StatusSegment",
+   "SegmentedStatusBar",
+   "PropertyBar",
+   "CommandToolbar",
+   "IconButton"
+  ],
+  33275,
+  {
+   "CommandToolbar": 3013,
+   "IconButton": 1975,
+   "ObjectTree": 1831,
+   "Part": 3391,
+   "ProTheme": 379,
+   "PropertyBar": 1945,
+   "SegmentedStatusBar": 2694,
+   "StatusSegment": 335,
+   "ToolChangedEventArgs": 252,
+   "ToolDefinition": 227,
+   "ToolFlyoutPanel": 2334,
+   "ToolGroup": 516,
+   "Toolbox": 8119,
+   "TreeNode": 594,
+   "TreeNodeEventArgs": 151,
+   "TreeRow": 66,
+   "UITimer": 548
+  }
+ ],
+ "iUI.Core/Controls/ToolTips.cs": [
+  [
+   "IToolTipProvider",
+   "ToolTipPresenter"
+  ],
+  8430,
+  {
+   "IToolTipProvider": 85,
+   "ToolTipPresenter": 6040
+  }
+ ],
+ "iUI.Core/Core.cs": [
+  [
+   "Point",
+   "Size",
+   "Rect",
+   "Thickness",
+   "Matrix",
+   "Orientation",
+   "PlacementMode",
+   "Visibility",
+   "FontWeight",
+   "FontStyle",
+   "TextAlignment",
+   "HorizontalAlignment",
+   "VerticalAlignment",
+   "Visual",
+   "ContainerVisual",
+   "RectangleVisual",
+   "TextVisual"
+  ],
+  15309,
+  {
+   "ContainerVisual": 42,
+   "FontStyle": 36,
+   "FontWeight": 51,
+   "HorizontalAlignment": 58,
+   "Matrix": 742,
+   "Orientation": 44,
+   "PlacementMode": 55,
+   "Point": 234,
+   "Rect": 762,
+   "RectangleVisual": 349,
+   "Size": 228,
+   "TextAlignment": 52,
+   "TextVisual": 1402,
+   "Thickness": 331,
+   "VerticalAlignment": 61,
+   "Visibility": 48,
+   "Visual": 9308
+  }
+ ],
+ "iUI.Core/CoreSupport.cs": [
+  [
+   "DependencyProperty",
+   "PropertyMetadata",
+   "DependencyPropertyChangedEventArgs"
+  ],
+  1753,
+  {
+   "DependencyProperty": 830,
+   "DependencyPropertyChangedEventArgs": 315,
+   "PropertyMetadata": 528
+  }
+ ],
+ "iUI.Core/Diagnostics/UITrace.cs": [
+  [
+   "UITrace"
+  ],
+  2401,
+  {
+   "UITrace": 1507
+  }
+ ],
+ "iUI.Core/Docking/Docking.cs": [
+  [
+   "DockSide",
+   "Docker",
+   "DockLocation",
+   "DockGroup",
+   "DockSite",
+   "FloatingDocker",
+   "DockManager",
+   "DockHost",
+   "DockTabStrip",
+   "DockTab",
+   "DockHeaderButton",
+   "DockGrip",
+   "DockCollapsedStrip"
+  ],
+  49376,
+  {
+   "DockCollapsedStrip": 3341,
+   "DockGrip": 693,
+   "DockGroup": 347,
+   "DockHeaderButton": 762,
+   "DockHost": 20863,
+   "DockLocation": 112,
+   "DockManager": 11135,
+   "DockSide": 52,
+   "DockSite": 365,
+   "DockTab": 1379,
+   "DockTabStrip": 1928,
+   "Docker": 645,
+   "FloatingDocker": 224
+  }
+ ],
+ "iUI.Core/FrameworkInfo.cs": [
+  [
+   "FrameworkInfo"
+  ],
+  355,
+  {
+   "FrameworkInfo": 171
+  }
+ ],
+ "iUI.Core/GlobalUsings.cs": [
+  [],
+  149,
+  {}
+ ],
+ "iUI.Core/Input/Cursor.cs": [
+  [
+   "StandardCursor",
+   "Cursor"
+  ],
+  6914,
+  {
+   "Cursor": 5112,
+   "StandardCursor": 403
+  }
+ ],
+ "iUI.Core/Input/InputManager.cs": [
+  [
+   "FocusManager",
+   "MouseCaptureManager",
+   "ClickCounter",
+   "PointerActivityKind",
+   "PointerActivityEventArgs",
+   "InputManager"
+  ],
+  14136,
+  {
+   "ClickCounter": 1003,
+   "FocusManager": 1177,
+   "InputManager": 8046,
+   "MouseCaptureManager": 944,
+   "PointerActivityEventArgs": 432,
+   "PointerActivityKind": 89
+  }
+ ],
+ "iUI.Core/Input/InputTypes.cs": [
+  [
+   "Keys",
+   "ModifierKeys",
+   "PointerButton",
+   "PointerButtons",
+   "PointerKind",
+   "RoutingStrategy",
+   "RoutedEventArgs",
+   "KeyEventArgs",
+   "PointerPoint",
+   "PointerEventArgs",
+   "TextInputEventArgs",
+   "FocusEventArgs",
+   "PointerCaptureChangedEventArgs",
+   "KeyGesture"
+  ],
+  12936,
+  {
+   "FocusEventArgs": 62,
+   "KeyEventArgs": 737,
+   "KeyGesture": 4322,
+   "Keys": 2838,
+   "ModifierKeys": 143,
+   "PointerButton": 86,
+   "PointerButtons": 157,
+   "PointerCaptureChangedEventArgs": 383,
+   "PointerEventArgs": 1427,
+   "PointerKind": 51,
+   "PointerPoint": 136,
+   "RoutedEventArgs": 300,
+   "RoutingStrategy": 60,
+   "TextInputEventArgs": 171
+  }
+ ],
+ "iUI.Core/Input/Interaction.cs": [
+  [
+   "FocusNavigation",
+   "PointerDeviceState",
+   "PointerManager"
+  ],
+  2159,
+  {
+   "FocusNavigation": 1192,
+   "PointerDeviceState": 196,
+   "PointerManager": 581
+  }
+ ],
+ "iUI.Core/Input/Navigation.cs": [
+  [
+   "KeyboardNavigation",
+   "AccessKeyManager"
+  ],
+  1478,
+  {
+   "AccessKeyManager": 400,
+   "KeyboardNavigation": 997
+  }
+ ],
+ "iUI.Core/Input/TextInputAssembler.cs": [
+  [
+   "TextInputAssembler"
+  ],
+  1361,
+  {
+   "TextInputAssembler": 797
+  }
+ ],
+ "iUI.Core/Input/VisualInput.cs": [
+  [
+   "Visual"
+  ],
+  2564,
+  {
+   "Visual": 1640
+  }
+ ],
+ "iUI.Core/Layout/Layout.cs": [
+  [
+   "IElementFactory",
+   "LayoutPanel",
+   "StackPanel",
+   "GridLength",
+   "Grid",
+   "Canvas",
+   "Dock",
+   "DockPanel",
+   "WrapPanel",
+   "VirtualizingStackPanel"
+  ],
+  10247,
+  {
+   "Canvas": 871,
+   "Dock": 40,
+   "DockPanel": 1214,
+   "Grid": 3057,
+   "GridLength": 246,
+   "IElementFactory": 140,
+   "LayoutPanel": 188,
+   "StackPanel": 877,
+   "VirtualizingStackPanel": 2074,
+   "WrapPanel": 1250
+  }
+ ],
+ "iUI.Core/Layout/TextLayout.cs": [
+  [
+   "TextLayoutOptions",
+   "TextRange",
+   "TextLine",
+   "CaretGeometry",
+   "FontLineMetrics",
+   "ITextMeasurer",
+   "EstimatedTextMeasurer",
+   "IShapedTextMeasurer",
+   "TextMeasurement",
+   "TextLayoutResult",
+   "TextLayoutEngine"
+  ],
+  17951,
+  {
+   "CaretGeometry": 87,
+   "EstimatedTextMeasurer": 1019,
+   "FontLineMetrics": 86,
+   "IShapedTextMeasurer": 196,
+   "ITextMeasurer": 186,
+   "TextLayoutEngine": 5297,
+   "TextLayoutOptions": 176,
+   "TextLayoutResult": 4819,
+   "TextLine": 95,
+   "TextMeasurement": 2793,
+   "TextRange": 139
+  }
+ ],
+ "iUI.Core/Platform/Headless.cs": [
+  [
+   "HeadlessWindowHost",
+   "HeadlessScreenService",
+   "HeadlessMessageService",
+   "HeadlessFileDialogService"
+  ],
+  2730,
+  {
+   "HeadlessFileDialogService": 519,
+   "HeadlessMessageService": 425,
+   "HeadlessScreenService": 282,
+   "HeadlessWindowHost": 1184
+  }
+ ],
+ "iUI.Core/Platform/IPlatform.cs": [
+  [
+   "IPlatform"
+  ],
+  1234,
+  {
+   "IPlatform": 495
+  }
+ ],
+ "iUI.Core/Platform/IRenderBackend.cs": [
+  [
+   "IRenderBackend"
+  ],
+  1771,
+  {
+   "IRenderBackend": 893
+  }
+ ],
+ "iUI.Core/Platform/IWindowHost.cs": [
+  [
+   "IWindowHost"
+  ],
+  3039,
+  {
+   "IWindowHost": 830
+  }
+ ],
+ "iUI.Core/Platform/PlatformServiceInterfaces.cs": [
+  [
+   "IClipboardBackend",
+   "FileFilter",
+   "IFileDialogService",
+   "MessageButtons",
+   "MessageIcon",
+   "MessageResult",
+   "IMessageService",
+   "IScreenService",
+   "ICursorHandleProvider",
+   "IFontCatalog",
+   "ITextOutlineProvider",
+   "ISystemSpellChecker"
+  ],
+  4659,
+  {
+   "FileFilter": 634,
+   "IClipboardBackend": 286,
+   "ICursorHandleProvider": 132,
+   "IFileDialogService": 354,
+   "IFontCatalog": 109,
+   "IMessageService": 153,
+   "IScreenService": 148,
+   "ISystemSpellChecker": 253,
+   "ITextOutlineProvider": 163,
+   "MessageButtons": 54,
+   "MessageIcon": 49,
+   "MessageResult": 52
+  }
+ ],
+ "iUI.Core/Platform/PlatformServices.cs": [
+  [
+   "PlatformServices"
+  ],
+  1779,
+  {
+   "PlatformServices": 1265
+  }
+ ],
+ "iUI.Core/Rendering/DrawingContext.cs": [
+  [
+   "IRenderable",
+   "FillRule",
+   "UiMetrics",
+   "PathData",
+   "DrawingContext"
+  ],
+  21296,
+  {
+   "DrawingContext": 12807,
+   "FillRule": 57,
+   "IRenderable": 70,
+   "PathData": 3405,
+   "UiMetrics": 220
+  }
+ ],
+ "iUI.Core/Rendering/IconRasterizer.cs": [
+  [
+   "IconRasterizer"
+  ],
+  14641,
+  {
+   "IconRasterizer": 13041
+  }
+ ],
+ "iUI.Core/Rendering/Icons.cs": [
+  [
+   "IconLayer",
+   "IconDefinition",
+   "Icons"
+  ],
+  118231,
+  {
+   "IconDefinition": 208,
+   "IconLayer": 122,
+   "Icons": 116083
+  }
+ ],
+ "iUI.Core/Rendering/InstalledFonts.cs": [
+  [
+   "InstalledFonts"
+  ],
+  2225,
+  {
+   "InstalledFonts": 1396
+  }
+ ],
+ "iUI.Core/Rendering/Rendering.cs": [
+  [
+   "DrawCommandKind",
+   "DrawCommand",
+   "DisplayList",
+   "CompositorDiagnosticsSnapshot",
+   "CompositorDiagnostics",
+   "IVisualRenderer",
+   "IControlRenderer",
+   "RendererRegistry",
+   "DisplayListBuilder"
+  ],
+  17758,
+  {
+   "CompositorDiagnostics": 768,
+   "CompositorDiagnosticsSnapshot": 186,
+   "DisplayList": 259,
+   "DisplayListBuilder": 14939,
+   "DrawCommand": 314,
+   "DrawCommandKind": 182,
+   "IControlRenderer": 127,
+   "IVisualRenderer": 77,
+   "RendererRegistry": 370
+  }
+ ],
+ "iUI.Core/Rendering/TextOutlines.cs": [
+  [
+   "TextOutlines"
+  ],
+  2212,
+  {
+   "TextOutlines": 1416
+  }
+ ],
+ "iUI.Core/Services.cs": [
+  [
+   "ServiceProvider",
+   "InMemoryClipboard",
+   "Clipboard"
+  ],
+  4185,
+  {
+   "Clipboard": 1163,
+   "InMemoryClipboard": 1302,
+   "ServiceProvider": 314
+  }
+ ],
+ "iUI.Core/Styling/ControlTemplateSystem.cs": [
+  [
+   "TemplatePartAttribute",
+   "TemplateVisualStateAttribute",
+   "TemplateManager",
+   "ThemeResources"
+  ],
+  1625,
+  {
+   "TemplateManager": 699,
+   "TemplatePartAttribute": 208,
+   "TemplateVisualStateAttribute": 266,
+   "ThemeResources": 308
+  }
+ ],
+ "iUI.Core/Styling/FluentTemplates.cs": [
+  [
+   "FluentTemplates",
+   "ButtonColors",
+   "State"
+  ],
+  5063,
+  {
+   "ButtonColors": 478,
+   "FluentTemplates": 3349,
+   "State": 506
+  }
+ ],
+ "iUI.Core/Styling/Styling.cs": [
+  [
+   "ResourceDictionary",
+   "Setter",
+   "Style",
+   "ThemeManager",
+   "ControlTemplate",
+   "DataTemplate",
+   "VisualStateGroup",
+   "VisualStateManager"
+  ],
+  3869,
+  {
+   "ControlTemplate": 233,
+   "DataTemplate": 198,
+   "ResourceDictionary": 281,
+   "Setter": 64,
+   "Style": 552,
+   "ThemeManager": 311,
+   "VisualStateGroup": 777,
+   "VisualStateManager": 1331
+  }
+ ],
+ "iUI.Core/Styling/Theme.cs": [
+  [
+   "ThemeResourceHost",
+   "ThemeResource"
+  ],
+  1411,
+  {
+   "ThemeResource": 759,
+   "ThemeResourceHost": 484
+  }
+ ],
+ "iUI.Core/Styling/ThemeService.cs": [
+  [
+   "ThemeVariant",
+   "DensityMode",
+   "ThemeProfile",
+   "ThemeService",
+   "SystemThemes"
+  ],
+  3299,
+  {
+   "DensityMode": 53,
+   "SystemThemes": 259,
+   "ThemeProfile": 904,
+   "ThemeService": 1948,
+   "ThemeVariant": 50
+  }
+ ],
+ "iUI.Core/VisualProperties.cs": [
+  [
+   "Visual"
+  ],
+  2126,
+  {
+   "Visual": 2062
+  }
+ ],
+ "iUI.Core/Windowing/DocumentPrompts.cs": [
+  [
+   "SaveChoice",
+   "DocumentPrompts"
+  ],
+  2246,
+  {
+   "DocumentPrompts": 1145,
+   "SaveChoice": 80
+  }
+ ],
+ "iUI.Core/Windowing/FileDialogService.cs": [
+  [
+   "FileDialogService"
+  ],
+  1449,
+  {
+   "FileDialogService": 936
+  }
+ ],
+ "iUI.Core/Windowing/Window.cs": [
+  [
+   "Window"
+  ],
+  25372,
+  {
+   "Window": 17801
+  }
+ ],
+ "iUI.Core/Windowing/WindowEvents.cs": [
+  [
+   "FileDropEventArgs",
+   "WindowExceptionEventArgs",
+   "WindowFrameChange",
+   "WindowFrameEventArgs"
+  ],
+  1140,
+  {
+   "FileDropEventArgs": 290,
+   "WindowExceptionEventArgs": 258,
+   "WindowFrameChange": 82,
+   "WindowFrameEventArgs": 180
+  }
+ ],
+ "iUI.Core/Windowing/WindowTypes.cs": [
+  [
+   "WindowKind",
+   "WindowStartupLocation",
+   "ShutdownMode",
+   "WindowOptions",
+   "PixelRect",
+   "WindowPlacementMath",
+   "WindowPlacementStore",
+   "Entry"
+  ],
+  8101,
+  {
+   "Entry": 1898,
+   "PixelRect": 332,
+   "ShutdownMode": 87,
+   "WindowKind": 93,
+   "WindowOptions": 708,
+   "WindowPlacementMath": 2086,
+   "WindowPlacementStore": 47,
+   "WindowStartupLocation": 82
+  }
+ ],
+ "iUI.Domains.Media/Abstractions/Geometry.cs": [
+  [
+   "Orientation",
+   "PointF",
+   "SizeF",
+   "RectF",
+   "ColorF"
+  ],
+  1447,
+  {
+   "ColorF": 532,
+   "Orientation": 50,
+   "PointF": 57,
+   "RectF": 700,
+   "SizeF": 65
+  }
+ ],
+ "iUI.Domains.Media/Abstractions/IDrawingContext.cs": [
+  [
+   "TextAlign",
+   "IVideoFrame",
+   "IDrawingContext"
+  ],
+  2197,
+  {
+   "IDrawingContext": 1001,
+   "IVideoFrame": 201,
+   "TextAlign": 48
+  }
+ ],
+ "iUI.Domains.Media/Abstractions/Input.cs": [
+  [
+   "ModifierKeys",
+   "PointerButton",
+   "Key",
+   "PointerArgs",
+   "KeyArgs"
+  ],
+  818,
+  {
+   "Key": 142,
+   "KeyArgs": 72,
+   "ModifierKeys": 72,
+   "PointerArgs": 171,
+   "PointerButton": 57
+  }
+ ],
+ "iUI.Domains.Media/Abstractions/MediaTheme.cs": [
+  [
+   "MediaTheme"
+  ],
+  2933,
+  {
+   "MediaTheme": 2789
+  }
+ ],
+ "iUI.Domains.Media/Abstractions/MediaWidget.cs": [
+  [
+   "MediaWidget"
+  ],
+  2626,
+  {
+   "MediaWidget": 1932
+  }
+ ],
+ "iUI.Domains.Media/Audio/Fader.cs": [
+  [
+   "Fader"
+  ],
+  6326,
+  {
+   "Fader": 5989
+  }
+ ],
+ "iUI.Domains.Media/Audio/Knob.cs": [
+  [
+   "Knob"
+  ],
+  3463,
+  {
+   "Knob": 3065
+  }
+ ],
+ "iUI.Domains.Media/Audio/LevelMeter.cs": [
+  [
+   "LevelMeter"
+  ],
+  7732,
+  {
+   "LevelMeter": 7120
+  }
+ ],
+ "iUI.Domains.Media/Audio/MeterBallistics.cs": [
+  [
+   "MeterBallistics"
+  ],
+  1931,
+  {
+   "MeterBallistics": 1532
+  }
+ ],
+ "iUI.Domains.Media/Audio/PeakPyramid.cs": [
+  [
+   "PeakPyramid"
+  ],
+  4346,
+  {
+   "PeakPyramid": 3503
+  }
+ ],
+ "iUI.Domains.Media/Audio/WaveformSources.cs": [
+  [
+   "IWaveformSource",
+   "MemoryWaveformSource"
+  ],
+  3799,
+  {
+   "IWaveformSource": 388,
+   "MemoryWaveformSource": 2803
+  }
+ ],
+ "iUI.Domains.Media/Audio/WaveformView.cs": [
+  [
+   "WaveformView"
+  ],
+  7603,
+  {
+   "WaveformView": 7121
+  }
+ ],
+ "iUI.Domains.Media/Hosting/IuiDrawingContext.cs": [
+  [
+   "IuiDrawingContext"
+  ],
+  4926,
+  {
+   "IuiDrawingContext": 4178
+  }
+ ],
+ "iUI.Domains.Media/Hosting/MediaWidgetHost.cs": [
+  [
+   "MediaWidgetHost",
+   "RgbaSurfaceFrame"
+  ],
+  5957,
+  {
+   "MediaWidgetHost": 4341,
+   "RgbaSurfaceFrame": 534
+  }
+ ],
+ "iUI.Domains.Media/Parameters/ParameterWidget.cs": [
+  [
+   "ParameterWidget"
+  ],
+  3751,
+  {
+   "ParameterWidget": 3178
+  }
+ ],
+ "iUI.Domains.Media/Parameters/ValueMapping.cs": [
+  [
+   "IValueMapping",
+   "LinearMapping",
+   "LogMapping",
+   "PowerMapping",
+   "PiecewiseMapping",
+   "ParameterRange"
+  ],
+  4752,
+  {
+   "IValueMapping": 169,
+   "LinearMapping": 301,
+   "LogMapping": 318,
+   "ParameterRange": 1238,
+   "PiecewiseMapping": 1683,
+   "PowerMapping": 465
+  }
+ ],
+ "iUI.Domains.Media/Threading/LevelBridge.cs": [
+  [
+   "LevelBridge"
+  ],
+  1483,
+  {
+   "LevelBridge": 1010
+  }
+ ],
+ "iUI.Domains.Media/Threading/SpscRingBuffer.cs": [
+  [
+   "SpscRingBuffer"
+  ],
+  1746,
+  {
+   "SpscRingBuffer": 1216
+  }
+ ],
+ "iUI.Domains.Media/Time/FrameRate.cs": [
+  [
+   "FrameRate",
+   "Timecode"
+  ],
+  3456,
+  {
+   "FrameRate": 1168,
+   "Timecode": 2026
+  }
+ ],
+ "iUI.Domains.Media/Time/PlaybackClock.cs": [
+  [
+   "PlaybackClock"
+  ],
+  2125,
+  {
+   "PlaybackClock": 1574
+  }
+ ],
+ "iUI.Domains.Media/Time/TimeRuler.cs": [
+  [
+   "TimeRuler"
+  ],
+  5784,
+  {
+   "TimeRuler": 5220
+  }
+ ],
+ "iUI.Domains.Media/Time/TimeViewport.cs": [
+  [
+   "TimeViewport",
+   "TimeViewportGestures"
+  ],
+  5651,
+  {
+   "TimeViewport": 4204,
+   "TimeViewportGestures": 448
+  }
+ ],
+ "iUI.Domains.Media/Transport/TransportBar.cs": [
+  [
+   "TimeDisplayMode",
+   "TransportBar"
+  ],
+  7994,
+  {
+   "TimeDisplayMode": 53,
+   "TransportBar": 7597
+  }
+ ],
+ "iUI.Domains.Media/Video/VideoLayout.cs": [
+  [
+   "VideoFitMode",
+   "VideoLayout"
+  ],
+  2197,
+  {
+   "VideoFitMode": 62,
+   "VideoLayout": 1743
+  }
+ ],
+ "iUI.Domains.Media/Video/VideoSurface.cs": [
+  [
+   "VideoSurface"
+  ],
+  5290,
+  {
+   "VideoSurface": 4622
+  }
+ ],
+ "iUI.Domains.Publishing/Accessibility/DocumentAccessibility.cs": [
+  [
+   "DocumentAccessibility"
+  ],
+  915,
+  {
+   "DocumentAccessibility": 699
+  }
+ ],
+ "iUI.Domains.Publishing/Controls/CanvasHost.cs": [
+  [
+   "CanvasPointerAction",
+   "CanvasPointerEventArgs",
+   "CanvasRenderContext",
+   "ICanvasScene",
+   "CanvasHost"
+  ],
+  15252,
+  {
+   "CanvasHost": 9862,
+   "CanvasPointerAction": 60,
+   "CanvasPointerEventArgs": 801,
+   "CanvasRenderContext": 770,
+   "ICanvasScene": 253
+  }
+ ],
+ "iUI.Domains.Publishing/Controls/ColorControls.cs": [
+  [
+   "ColorSlider",
+   "SwatchItem",
+   "SwatchEventArgs",
+   "SwatchGrid",
+   "ColorCompareChip",
+   "ColorWheel",
+   "ColorDrawing"
+  ],
+  16978,
+  {
+   "ColorCompareChip": 1125,
+   "ColorDrawing": 3113,
+   "ColorSlider": 2705,
+   "ColorWheel": 2660,
+   "SwatchEventArgs": 358,
+   "SwatchGrid": 4291,
+   "SwatchItem": 145
+  }
+ ],
+ "iUI.Domains.Publishing/Controls/PublishingControls.cs": [
+  [
+   "ColorSwatch",
+   "PaletteColorEventArgs",
+   "ColorPalette",
+   "Unit",
+   "UnitConverter",
+   "UnitSpinBox",
+   "SpinArrowButton",
+   "TickKind",
+   "RulerTick",
+   "Ruler",
+   "ColorMath",
+   "ColorMixer"
+  ],
+  41862,
+  {
+   "ColorMath": 2942,
+   "ColorMixer": 3242,
+   "ColorPalette": 10501,
+   "ColorSwatch": 105,
+   "PaletteColorEventArgs": 252,
+   "Ruler": 5721,
+   "RulerTick": 92,
+   "SpinArrowButton": 1115,
+   "TickKind": 46,
+   "Unit": 79,
+   "UnitConverter": 4709,
+   "UnitSpinBox": 6883
+  }
+ ],
+ "iUI.Domains.Publishing/Controls/SpellingBar.cs": [
+  [
+   "SpellingBar"
+  ],
+  4540,
+  {
+   "SpellingBar": 3217
+  }
+ ],
+ "iUI.Domains.Publishing/GlobalUsings.cs": [
+  [],
+  144,
+  {}
+ ],
+ "iUI.Domains.Publishing/Services/DocumentFileDialogs.cs": [
+  [
+   "DocumentFileDialogs"
+  ],
+  667,
+  {
+   "DocumentFileDialogs": 396
+  }
+ ],
+ "iUI.Domains.Publishing/Services/SpellChecker.cs": [
+  [
+   "Misspelling",
+   "SpellChecker"
+  ],
+  8991,
+  {
+   "Misspelling": 71,
+   "SpellChecker": 6938
+  }
+ ],
+ "iUI.Platform.Windows/DirectWriteOutlineProvider.cs": [
+  [
+   "DirectWriteOutlineProvider"
+  ],
+  1945,
+  {
+   "DirectWriteOutlineProvider": 1501
+  }
+ ],
+ "iUI.Platform.Windows/DirectWriteTextMeasurer.cs": [
+  [
+   "DirectWriteTextMeasurer"
+  ],
+  4356,
+  {
+   "DirectWriteTextMeasurer": 3640
+  }
+ ],
+ "iUI.Platform.Windows/GlobalUsings.cs": [
+  [],
+  67,
+  {}
+ ],
+ "iUI.Platform.Windows/Interop/NativeMethods.cs": [
+  [
+   "NativeMethods",
+   "WndProc",
+   "WNDCLASSEX",
+   "MSG",
+   "POINT",
+   "RECT",
+   "OPENFILENAME",
+   "PAINTSTRUCT",
+   "TRACKMOUSEEVENT",
+   "POINTER_INFO",
+   "POINTER_PEN_INFO"
+  ],
+  11804,
+  {
+   "MSG": 173,
+   "NativeMethods": 99,
+   "OPENFILENAME": 718,
+   "PAINTSTRUCT": 314,
+   "POINT": 90,
+   "POINTER_INFO": 483,
+   "POINTER_PEN_INFO": 8739,
+   "RECT": 136,
+   "TRACKMOUSEEVENT": 160,
+   "WNDCLASSEX": 342,
+   "WndProc": 153
+  }
+ ],
+ "iUI.Platform.Windows/Interop/WindowNative.cs": [
+  [
+   "WindowNative",
+   "RECT",
+   "POINT",
+   "MONITORINFO",
+   "WINDOWPLACEMENT",
+   "DropNative"
+  ],
+  4816,
+  {
+   "DropNative": 77,
+   "MONITORINFO": 161,
+   "POINT": 717,
+   "RECT": 104,
+   "WINDOWPLACEMENT": 3546,
+   "WindowNative": 79
+  }
+ ],
+ "iUI.Platform.Windows/NativeD3DRenderer.cs": [
+  [
+   "NativeD3DRenderer"
+  ],
+  12001,
+  {
+   "NativeD3DRenderer": 10269
+  }
+ ],
+ "iUI.Platform.Windows/SplashScreen.cs": [
+  [
+   "SplashTheme",
+   "SplashOptions",
+   "SplashScreen"
+  ],
+  13808,
+  {
+   "SplashOptions": 204,
+   "SplashScreen": 12122,
+   "SplashTheme": 47
+  }
+ ],
+ "iUI.Platform.Windows/Win32Clipboard.cs": [
+  [
+   "WindowsClipboard",
+   "Win32ClipboardBackend"
+  ],
+  10307,
+  {
+   "Win32ClipboardBackend": 563,
+   "WindowsClipboard": 7850
+  }
+ ],
+ "iUI.Platform.Windows/Win32CursorProvider.cs": [
+  [
+   "Win32CursorProvider",
+   "BITMAPINFOHEADER",
+   "ICONINFO"
+  ],
+  3992,
+  {
+   "BITMAPINFOHEADER": 390,
+   "ICONINFO": 1156,
+   "Win32CursorProvider": 2088
+  }
+ ],
+ "iUI.Platform.Windows/Win32FileDialogService.cs": [
+  [
+   "Win32FileDialogService"
+  ],
+  4738,
+  {
+   "Win32FileDialogService": 4110
+  }
+ ],
+ "iUI.Platform.Windows/Win32FontCatalog.cs": [
+  [
+   "Win32FontCatalog"
+  ],
+  8639,
+  {
+   "Win32FontCatalog": 6954
+  }
+ ],
+ "iUI.Platform.Windows/Win32InputTranslator.cs": [
+  [
+   "Win32InputTranslator"
+  ],
+  5286,
+  {
+   "Win32InputTranslator": 3807
+  }
+ ],
+ "iUI.Platform.Windows/Win32MessageService.cs": [
+  [
+   "Win32MessageService"
+  ],
+  1234,
+  {
+   "Win32MessageService": 1029
+  }
+ ],
+ "iUI.Platform.Windows/Win32Platform.cs": [
+  [
+   "Win32Platform"
+  ],
+  2020,
+  {
+   "Win32Platform": 1320
+  }
+ ],
+ "iUI.Platform.Windows/Win32ScreenService.cs": [
+  [
+   "Win32ScreenService"
+  ],
+  466,
+  {
+   "Win32ScreenService": 261
+  }
+ ],
+ "iUI.Platform.Windows/Win32Support.cs": [
+  [
+   "RegionRects",
+   "WindowMessageEventArgs"
+  ],
+  1928,
+  {
+   "RegionRects": 1109,
+   "WindowMessageEventArgs": 362
+  }
+ ],
+ "iUI.Platform.Windows/Win32WindowHost.cs": [
+  [
+   "Win32WindowHost"
+  ],
+  41084,
+  {
+   "Win32WindowHost": 34721
+  }
+ ],
+ "iUI.Platform.Windows/Win32WindowStyles.cs": [
+  [
+   "WindowStyles"
+  ],
+  2108,
+  {
+   "WindowStyles": 1813
+  }
+ ],
+ "iUI.Platform.Windows/WindowsSpellChecker.cs": [
+  [
+   "WindowsSpellChecker"
+  ],
+  6159,
+  {
+   "WindowsSpellChecker": 5747
+  }
+ ]
+}

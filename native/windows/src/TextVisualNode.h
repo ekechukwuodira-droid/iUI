@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-LOEL-1.0-or-later
+// Copyright (c) 2026 Luminiz Technologies Limited.
+#pragma once
+#include "VisualNodeBase.h"
+#include <string>
+namespace iui {class TextVisualNode final:public VisualNodeBase{public:TextVisualNode(UINT32 i,const RectF& b,LPCWSTR t):VisualNodeBase(i,b),m_text(t?t:L""){}HRESULT QueryInterface(REFIID,void**)override;HRESULT GetKind(SceneNodeKind*)override;HRESULT SetText(LPCWSTR)override;HRESULT GetText(LPWSTR,UINT32*)override;HRESULT SetFont(LPCWSTR,float,UINT32,int,UINT32,int)override;std::wstring TextCopy()const{std::lock_guard<std::mutex>l(m_mutex);return m_text;}std::wstring FontFamilyCopy()const{std::lock_guard<std::mutex>l(m_mutex);return m_fontFamily;}float FontSizeCopy()const{std::lock_guard<std::mutex>l(m_mutex);return m_fontSize;}UINT32 FontWeightCopy()const{std::lock_guard<std::mutex>l(m_mutex);return m_fontWeight;}bool ItalicCopy()const{std::lock_guard<std::mutex>l(m_mutex);return m_italic;}UINT32 ForegroundCopy()const{std::lock_guard<std::mutex>l(m_mutex);return m_foreground;}int WrappingCopy()const{std::lock_guard<std::mutex>l(m_mutex);return m_wrapping;}private:std::wstring m_text,m_fontFamily=L"Segoe UI";float m_fontSize=16;UINT32 m_fontWeight=400,m_foreground=0xFF000000;bool m_italic=false;int m_wrapping=0;};}
